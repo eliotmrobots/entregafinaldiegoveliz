@@ -1,0 +1,26 @@
+<div class="contenedor">
+  <h1>Productos</h1>
+
+  <div class="nav">
+    <a href="/">Productos</a>
+    <a href="/carts">Carritos</a>
+  </div>
+
+  <div class="lista">
+    {{#each products}}
+      <div class="card">
+        <h2>{{this.title}}</h2>
+        <p>Categoria: {{this.category}}</p>
+        <p>Precio: $ {{this.price}}</p>
+        <p>Stock: {{this.stock}}</p>
+        <button>agregar al carrito <a href="/carts"></a></button>
+      </div>
+    {{/each}}
+  </div>
+
+  <div class="nav">
+    {{#each links}}
+      <a href="{{this.link}}">{{this.text}}</a>
+    {{/each}}
+  </div>
+</div>

@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+}
+
+.contenedor {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.nav {
+  margin: 15px 0;
+}
+
+.nav a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 8px 12px;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  background-color: white;
+  color: black;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
